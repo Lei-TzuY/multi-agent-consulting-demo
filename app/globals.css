@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #f5f7fa;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  color: #14161a;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.84), rgba(245, 247, 250, 0.96)),
+    #f5f7fa;
+  font-family:
+    Arial,
+    "Microsoft JhengHei",
+    "PingFang TC",
+    sans-serif;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(25, 119, 107, 0.26);
+  outline-offset: 2px;
+}
